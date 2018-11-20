@@ -24,5 +24,7 @@ Once you have all items installed on your system you will open Android Studio an
 
 ## Installing
 
+If you would like to root your phone please look up specific directions for your make and model of phone, be aware that this often voids your warranty so do so at your own risk. 
+
 To install the APK on your phone you'll need to have developer settings enabled and USB debugging turned on. This is Done by going into your settings, about phone, and tapping on the OS version several times (usually around 5). You will get an alert saying that you are now a developer. Go back into your settings, go to advanced or more settings, Developer Options, and select USB Debugging as well as Install via USB. Now that's complete plug your phone into your computer, and on your phone select **File Transfer**. On your computer open either a new explorer window or on mac open Android File Transfer. Navigate to a directory you want the APK to be, the Downloads directory is usually a good one. Drag the APK from `~/Documents/PNTP/app/build/outputs/apk/debug` to the directory of your choice. Unplug the phone and use a file explorer on the phone to navigate to the APK, click it and install it.
 
